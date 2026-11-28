@@ -226,29 +226,43 @@ A full-stack, cross-platform financial mobile application designed to monitor ma
 
 <div align="center">
 
-  <!-- Stats & Top Langs Side-by-Side -->
-  <img src="https://github-readme-stats.vercel.app/api?username=mahivyas001&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=eceff4&icon_color=7dd3fc&bg_color=2e3440" height="175" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahivyas001&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=eceff4&bg_color=2e3440" height="175" alt="Top Languages" />
+  <!-- Self-Hosted Dual-Theme Stats & Languages -->
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+          <img src="assets/stats-dark.svg" width="100%" alt="Activity Statistics" />
+        </picture>
+      </td>
+      <td width="50%" align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+          <img src="assets/languages-dark.svg" width="100%" alt="Languages by Volume" />
+        </picture>
+      </td>
+    </tr>
+  </table>
 
-  <br /><br />
+  <br />
 
   <!-- GitHub Streak Stats -->
   <img src="https://streak-stats.demolab.com/?user=mahivyas001&theme=nord&border=7dd3fc&fire=7dd3fc&ring=7dd3fc&currStreakLabel=7dd3fc&background=2e3440&currStreakNum=eceff4&sideNums=eceff4&sideLabels=eceff4&dates=eceff4" width="85%" alt="GitHub Streak" />
-
-  <br /><br />
-
-  <!-- GitHub Profile Trophies -->
-  <img src="https://github-profile-trophies.vercel.app/?username=mahivyas001&theme=nord&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" width="100%" alt="GitHub Trophies" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 📅 GitHub Contributions
 
 <div align="center">
-  <img src="https://github-activity-graph.vercel.app/graph?username=mahivyas001&theme=nord&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=88c0d0&area=true&hide_border=false&border=7dd3fc" width="100%" alt="Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
+    <img src="assets/contributions-dark.svg" width="100%" alt="Mahi Vyas Contribution Graph" />
+  </picture>
 </div>
 
 ---

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 200" width="100%" height="auto">
+  <defs>
+    <linearGradient id="bg-grad-stats" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e3440" />
+      <stop offset="100%" stop-color="#3b4252" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .card {
+      fill: url(#bg-grad-stats);
+      stroke: #7dd3fc;
+      stroke-width: 1.2;
+      rx: 10px;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #7dd3fc;
+    }
+    .stat-val {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      fill: #7dd3fc;
+    }
+    .stat-lbl {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      fill: #81a1c1;
+    }
+  </style>
+
+  <rect x="1" y="1" width="408" height="198" class="card" />
+
+  <!-- Header -->
+  <g transform="translate(20, 24)">
+    <svg width="18" height="18" viewBox="0 0 16 16" fill="#7dd3fc">
+      <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0ZM1.5 8a6.5 6.5 0 1 1 13 0 6.5 6.5 0 0 1-13 0Zm7-4.75a.75.75 0 0 0-1.5 0v5c0 .2.08.39.22.53l3 3a.75.75 0 0 0 1.06-1.06L8.5 7.94V3.25Z"/>
+    </svg>
+    <text x="26" y="14" class="title">Activity Statistics</text>
+  </g>
+
+    <g transform="translate(20, 60)">
+      <rect width="180" height="55" rx="8" fill="#242933" />
+      <text x="14" y="24" class="stat-val">159</text>
+      <text x="14" y="42" class="stat-lbl">Total Contributions</text>
+    </g>
+    <g transform="translate(210, 60)">
+      <rect width="180" height="55" rx="8" fill="#242933" />
+      <text x="14" y="24" class="stat-val">13</text>
+      <text x="14" y="42" class="stat-lbl">Public Repositories</text>
+    </g>
+    <g transform="translate(20, 125)">
+      <rect width="180" height="55" rx="8" fill="#242933" />
+      <text x="14" y="24" class="stat-val">2 Days</text>
+      <text x="14" y="42" class="stat-lbl">Current Streak</text>
+    </g>
+    <g transform="translate(210, 125)">
+      <rect width="180" height="55" rx="8" fill="#242933" />
+      <text x="14" y="24" class="stat-val">4 Days</text>
+      <text x="14" y="42" class="stat-lbl">Longest Streak</text>
+    </g>
+</svg>
