@@ -85,7 +85,7 @@
       <path d="M10.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm.93-1a3.501 3.501 0 0 0-6.86 0H1.75a.75.75 0 0 0 0 1.5h2.82a3.501 3.501 0 0 0 6.86 0h2.82a.75.75 0 0 0 0-1.5h-2.82Z"/>
     </svg>
     <text x="26" y="14" class="title">GitHub Contributions</text>
-    <text x="200" y="14" class="sub">• 159 contributions in the last year</text>
+    <text x="200" y="14" class="sub">• 160 contributions in the last year</text>
   </g>
 
   <!-- Streak Pill -->
@@ -286,8 +286,8 @@
     <rect class="cell" x="381" y="90" width="11" height="11" rx="2.5" fill="#38bdf8" style="animation-delay: 0.864s;"><title>7 contributions on 2026-05-12</title></rect>
     <rect class="cell" x="381" y="104" width="11" height="11" rx="2.5" fill="#0284c7" style="animation-delay: 0.912s;"><title>3 contributions on 2026-05-13</title></rect>
     <rect class="cell" x="381" y="118" width="11" height="11" rx="2.5" fill="#3b4252" style="animation-delay: 0.96s;"><title>0 contributions on 2026-05-14</title></rect>
-    <rect class="cell" x="381" y="132" width="11" height="11" rx="2.5" fill="#7dd3fc" style="animation-delay: 1.008s;"><title>14 contributions on 2026-05-15</title></rect>
-    <rect class="cell" x="381" y="146" width="11" height="11" rx="2.5" fill="#7dd3fc" style="animation-delay: 1.056s;"><title>16 contributions on 2026-05-16</title></rect>
+    <rect class="cell" x="381" y="132" width="11" height="11" rx="2.5" fill="#7dd3fc" style="animation-delay: 1.008s;"><title>15 contributions on 2026-05-15</title></rect>
+    <rect class="cell" x="381" y="146" width="11" height="11" rx="2.5" fill="#7dd3fc" style="animation-delay: 1.056s;"><title>15 contributions on 2026-05-16</title></rect>
     <rect class="cell" x="395" y="62" width="11" height="11" rx="2.5" fill="#0369a1" style="animation-delay: 0.8s;"><title>2 contributions on 2026-05-17</title></rect>
     <rect class="cell" x="395" y="76" width="11" height="11" rx="2.5" fill="#3b4252" style="animation-delay: 0.848s;"><title>0 contributions on 2026-05-18</title></rect>
     <rect class="cell" x="395" y="90" width="11" height="11" rx="2.5" fill="#3b4252" style="animation-delay: 0.896s;"><title>0 contributions on 2026-05-19</title></rect>
@@ -483,7 +483,7 @@
     <rect class="cell" x="773" y="104" width="11" height="11" rx="2.5" fill="#3b4252" style="animation-delay: 1.808s;"><title>0 contributions on 2026-11-25</title></rect>
     <rect class="cell" x="773" y="118" width="11" height="11" rx="2.5" fill="#3b4252" style="animation-delay: 1.856s;"><title>0 contributions on 2026-11-26</title></rect>
     <rect class="cell" x="773" y="132" width="11" height="11" rx="2.5" fill="#0284c7" style="animation-delay: 1.904s;"><title>3 contributions on 2026-11-27</title></rect>
-    <rect class="cell" x="773" y="146" width="11" height="11" rx="2.5" fill="#0284c7" style="animation-delay: 1.952s;"><title>4 contributions on 2026-11-28</title></rect>
+    <rect class="cell" x="773" y="146" width="11" height="11" rx="2.5" fill="#0284c7" style="animation-delay: 1.952s;"><title>5 contributions on 2026-11-28</title></rect>
   </g>
 
   <!-- Legend -->

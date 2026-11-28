@@ -45,7 +45,7 @@
 
     <g transform="translate(20, 60)">
       <rect width="180" height="55" rx="8" fill="#242933" />
-      <text x="14" y="24" class="stat-val">159</text>
+      <text x="14" y="24" class="stat-val">160</text>
       <text x="14" y="42" class="stat-lbl">Total Contributions</text>
     </g>
     <g transform="translate(210, 60)">

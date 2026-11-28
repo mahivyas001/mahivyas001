@@ -46,16 +46,16 @@
     <g transform="translate(20, 62)">
       <circle cx="5" cy="5" r="4.5" fill="#3572A5" />
       <text x="16" y="9" class="lang-name">Python</text>
-      <text x="140" y="9" text-anchor="end" class="lang-pct">62.4%</text>
+      <text x="140" y="9" text-anchor="end" class="lang-pct">63.0%</text>
       <rect x="150" y="2" width="220" height="8" rx="4" fill="#e2e8f0" />
-      <rect x="150" y="2" width="118" height="8" rx="4" fill="#3572A5" />
+      <rect x="150" y="2" width="119" height="8" rx="4" fill="#3572A5" />
     </g>
     <g transform="translate(20, 88)">
       <circle cx="5" cy="5" r="4.5" fill="#3178C6" />
       <text x="16" y="9" class="lang-name">TypeScript</text>
-      <text x="140" y="9" text-anchor="end" class="lang-pct">32.8%</text>
+      <text x="140" y="9" text-anchor="end" class="lang-pct">32.3%</text>
       <rect x="150" y="2" width="220" height="8" rx="4" fill="#e2e8f0" />
-      <rect x="150" y="2" width="62" height="8" rx="4" fill="#3178C6" />
+      <rect x="150" y="2" width="61" height="8" rx="4" fill="#3178C6" />
     </g>
     <g transform="translate(20, 114)">
       <circle cx="5" cy="5" r="4.5" fill="#F7DF1E" />
