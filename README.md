@@ -1,28 +1,25 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e3440,100:3b4252&height=220&section=header&text=Mahi%20Vyas&fontSize=52&fontColor=7dd3fc&animation=twinkling&desc=Full-Stack%20Developer%20%26%20AI%20Engineer&descSize=20&descAlignY=68&descColor=eceff4" width="100%" alt="Mahi Vyas Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e3440,100:3b4252&height=200&section=header&text=Mahi%20Vyas&fontSize=48&fontColor=7dd3fc&animation=twinkling&desc=Full-Stack%20Developer%20%26amp%3B%20AI%20Engineer&descSize=19&descAlignY=70&descColor=eceff4" width="100%" alt="Mahi Vyas Header" />
 
   <!-- Typing SVG Animation -->
   <a href="https://github.com/mahivyas001">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7DD3FC&center=true&vCenter=true&width=620&height=45&lines=Building+Intelligent+AI+Systems;Full-Stack+%26+Mobile+Development;Backend+Engineering+with+FastAPI;Exploring+AI+Security+%26+Code+Analysis" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=7DD3FC&center=true&vCenter=true&width=620&height=35&lines=Building+Intelligent+AI+Systems;Full-Stack+%26+Mobile+Development;Backend+Engineering+with+FastAPI;Exploring+AI+Security+%26+Code+Analysis" alt="Typing SVG" />
   </a>
 
-  <br />
-
-  <!-- Career Status Badge -->
-  <a href="mailto:vyasmahi009@gmail.com">
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Internship%20Opportunities-7dd3fc?style=for-the-badge&logoColor=2e3440&labelColor=2e3440" alt="Open to Internship Opportunities" />
-  </a>
-
-  <br /><br />
-
-  <!-- Profile Badges -->
-  <img src="https://komarev.com/ghpvc/?username=mahivyas001&label=Profile%20Views&color=7dd3fc&style=flat-square" alt="Profile Views" />
-  &nbsp;
-  <a href="https://github.com/mahivyas001?tab=followers">
-    <img src="https://img.shields.io/github/followers/mahivyas001?label=Followers&style=flat-square&color=7dd3fc&logo=github&logoColor=eceff4&labelColor=2e3440" alt="GitHub Followers" />
-  </a>
+  <!-- Status & Profile Badges -->
+  <p align="center">
+    <a href="mailto:vyasmahi009@gmail.com">
+      <img src="https://img.shields.io/badge/Status-Open%20to%20Internship%20Opportunities-7dd3fc?style=for-the-badge&logoColor=2e3440&labelColor=2e3440" height="28" alt="Open to Internship Opportunities" />
+    </a>
+    &nbsp;
+    <img src="https://komarev.com/ghpvc/?username=mahivyas001&label=Profile%20Views&color=7dd3fc&style=flat-square" height="28" alt="Profile Views" />
+    &nbsp;
+    <a href="https://github.com/mahivyas001?tab=followers">
+      <img src="https://img.shields.io/github/followers/mahivyas001?label=Followers&style=flat-square&color=7dd3fc&logo=github&logoColor=eceff4&labelColor=2e3440" height="28" alt="GitHub Followers" />
+    </a>
+  </p>
 
 </div>
 
@@ -31,20 +28,6 @@
 ## 👨‍💻 Who I Am
 
 ```typescript
-interface DeveloperProfile {
-  name: string;
-  title: string;
-  email: string;
-  openTo: string[];
-  focusAreas: string[];
-  featuredWork: string[];
-  profiles: {
-    github: string;
-    linkedin: string;
-    leetcode: string;
-  };
-}
-
 const mahi: DeveloperProfile = {
   name: "Mahi Vyas",
   title: "Full-Stack Developer & AI Engineer",
@@ -61,11 +44,7 @@ const mahi: DeveloperProfile = {
     "Mobile & Full-Stack Development",
     "Backend Systems"
   ],
-  featuredWork: [
-    "code-review-agent",
-    "diffsmith",
-    "FinCue"
-  ],
+  featuredWork: ["code-review-agent", "diffsmith", "FinCue"],
   profiles: {
     github: "https://github.com/mahivyas001",
     linkedin: "https://linkedin.com/in/mahivyas001",
@@ -260,7 +239,7 @@ A full-stack, cross-platform financial mobile application designed to monitor ma
   <br /><br />
 
   <!-- GitHub Profile Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=mahivyas001&theme=nord&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" width="100%" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophies.vercel.app/?username=mahivyas001&theme=nord&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" width="100%" alt="GitHub Trophies" />
 
 </div>
 
@@ -269,7 +248,7 @@ A full-stack, cross-platform financial mobile application designed to monitor ma
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahivyas001&theme=nord&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=88c0d0&area=true&hide_border=false&border=7dd3fc" width="100%" alt="Contribution Graph" />
+  <img src="https://github-activity-graph.vercel.app/graph?username=mahivyas001&theme=nord&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=88c0d0&area=true&hide_border=false&border=7dd3fc" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
