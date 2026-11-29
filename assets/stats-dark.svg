@@ -55,7 +55,7 @@
     </g>
     <g transform="translate(20, 125)">
       <rect width="180" height="55" rx="8" fill="#242933" />
-      <text x="14" y="24" class="stat-val">2 Days</text>
+      <text x="14" y="24" class="stat-val">0 Days</text>
       <text x="14" y="42" class="stat-lbl">Current Streak</text>
     </g>
     <g transform="translate(210, 125)">
